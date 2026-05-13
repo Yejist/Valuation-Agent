@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import pytest; print\\(pytest.__version__\\)\")",
+      "Read(//Users/yeji/**)",
+      "Bash(pip3 list *)",
+      "Bash(python3 *)"
+    ]
+  }
+}
